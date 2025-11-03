@@ -1,0 +1,164 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    width: 100%;
+}
+
+
+nav{
+   
+    height: 40px;
+    /* position: fixed;  */
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 420px;
+    background-color: azure;
+}
+.div1{
+    
+    height: 20px;
+    width: 100px;
+    text-align: center;
+    padding: 10px;
+    font-family: sans-serif;
+}
+
+
+                /* section1 */
+
+
+
+.s1{
+    
+    height: 1250px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 290px 290px 290px 290px;
+    grid-template-rows: 600px;
+    place-content: center center;
+    gap: 10px;
+
+
+}
+.s2{
+   
+    text-align: center;
+    line-height: 1.5;
+    font-family: sans-serif;
+
+}
+
+                /* section 2 */
+.s3{
+   
+    height: 60px;
+    width: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction:row;
+    justify-content: center;
+   
+}
+.div2 {
+    
+    color:black;
+    height: 30px;
+    width: 40px;
+    text-align: center;
+    padding-top: 11px;
+}
+
+.div3{
+     background-color: black;
+    color:white;
+    height: 30px;
+    width: 40px;
+    text-align: center;
+    padding-top: 11px;
+}
+
+                /* SECTION 3 */
+.s5{
+    
+    align-items: center;
+    width: 100%;
+
+}
+.S4{
+    
+    height:800px;
+    width: 1200px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 104px;
+    
+   
+}
+
+.img3 {
+    height: 540px;
+    width: 800px;
+    border-radius: 10px;
+}
+
+                /* section 4 */
+
+.s6{
+    /* border: 2px solid; */
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+
+.s7{
+    /* border: 2px solid; */
+    height: 280px;
+    width: 440px;
+    text-align: left;
+    padding-top: 100px;
+}
+.s8{
+    /* border: 2px solid; */
+    height: 280px;
+    width: 440px;
+    text-align: left;
+    padding-top: 100px;
+}
+.s9 {
+    /* border: 2px solid; */
+    height: 145px;
+    width: 440px;
+    text-align: left;
+    padding-top: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    padding-bottom: 132px;
+}
+
+.c1 {
+    /* border: 2px solid; */
+    height: 51px;
+    width: 216px;
+    display: flex;
+    text-align: left;
+    padding-left: 3px;
+}
+
+.img4{
+    height:50px ;
+    width: 50px ;
+}
+
+span{
+    background-color: black;
+    color: aliceblue;
+    padding: 5px;
+
+}
